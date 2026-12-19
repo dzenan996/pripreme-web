@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="bs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pripreme – pripreme za čas, godišnji i mjesečni planovi</title>
+<meta name="description" content="Pripreme za čas, godišnji i mjesečni planovi po zakonima i kurikulumu u BiH. Za učitelje, nastavnike, profesore, imame i muallime. Web, Windows i Android.">
+<link rel="icon" href="logo.svg">
+<style>
+  /* ====== PODACI ZA IZMJENU (kontakt, cijene, linkovi) ====== */
+  :root { --blue: #1F5FD1; --navy: #0f2a5c; --ink: #10213f; --muted: #51607a; --bg: #f3f6fc; --gold: #f5b82e; --line: #dbe3f1; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Inter, "Segoe UI", system-ui, sans-serif; color: var(--ink); background: #fff; line-height: 1.55; }
+  a { color: var(--blue); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+  header { position: sticky; top: 0; background: rgba(255,255,255,.95); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); z-index: 5; }
+  header .wrap { display: flex; align-items: center; gap: 18px; height: 66px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; color: var(--ink); text-decoration: none; margin-right: auto; }
+  .brand img { width: 34px; height: 34px; }
+  .brand span { color: var(--blue); }
+  nav a { color: var(--ink); text-decoration: none; font-weight: 600; margin-left: 18px; }
+  .btn { display: inline-block; background: var(--blue); color: #fff; padding: 13px 22px; border-radius: 12px; font-weight: 800; text-decoration: none; border: 0; }
+  .btn.light { background: #fff; color: var(--navy); }
+  .btn.ghost { background: transparent; color: var(--blue); border: 2px solid var(--blue); }
+  .hero { background: var(--navy); color: #fff; padding: 72px 0 80px; }
+  .hero h1 { font-size: clamp(34px, 5vw, 56px); line-height: 1.1; margin: 0 0 18px; }
+  .hero p { font-size: 20px; max-width: 720px; opacity: .92; margin: 0 0 28px; }
+  .hero .row { display: flex; gap: 14px; flex-wrap: wrap; }
+  .badges { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 26px; }
+  .badges span { background: rgba(255,255,255,.12); padding: 7px 14px; border-radius: 999px; font-size: 15px; }
+  section { padding: 70px 0; }
+  section.alt { background: var(--bg); }
+  h2 { font-size: clamp(28px, 3.5vw, 38px); margin: 0 0 12px; }
+  .lead { color: var(--muted); font-size: 18px; max-width: 760px; margin: 0 0 34px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 24px; }
+  .card h3 { margin: 0 0 8px; font-size: 20px; }
+  .card p { margin: 0; color: var(--muted); }
+  .ico { width: 46px; height: 46px; border-radius: 12px; background: #e6edfc; color: var(--blue); display: grid; place-items: center; font-size: 24px; font-weight: 800; margin-bottom: 14px; }
+  .steps { counter-reset: s; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+  .steps .card::before { counter-increment: s; content: counter(s); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--blue); color: #fff; font-weight: 800; margin-bottom: 12px; }
+  .prices { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; align-items: stretch; }
+  .price { border: 2px solid var(--line); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 14px; background: #fff; }
+  .price.best { border-color: var(--blue); box-shadow: 0 10px 30px rgba(29,78,216,.12); }
+  .price .tag { align-self: flex-start; background: var(--gold); color: var(--ink); font-weight: 800; font-size: 13px; padding: 4px 10px; border-radius: 999px; }
+  .amount { font-size: 42px; font-weight: 800; }
+  .amount small { font-size: 16px; color: var(--muted); font-weight: 600; }
+  .price .btn, .downloads .btn { text-align: center; }
+  .price ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
+  .note { background: #fff7e0; border: 1px solid #f3dfa2; border-radius: 16px; padding: 18px 22px; margin-top: 22px; }
+  .downloads { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; }
+  .downloads .card { display: flex; flex-direction: column; gap: 12px; }
+  .btn.off { opacity: .45; pointer-events: none; }
+  .soon { color: var(--muted); font-weight: 700; }
+  form { display: grid; gap: 14px; max-width: 640px; }
+  label { font-weight: 700; display: grid; gap: 6px; }
+  input, select, textarea { font: inherit; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; }
+  footer { background: var(--navy); color: #c8d3ea; padding: 34px 0; font-size: 15px; }
+  footer a { color: #fff; }
+  @media (max-width: 720px) { nav { display: none; } .hero { padding: 52px 0 60px; } }
+</style>
+</head>
+
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#"><img src="logo.svg" alt="">Pripreme</a>
+  <nav><a href="#mogucnosti">Mogućnosti</a><a href="#paketi">Paketi</a><a href="#preuzimanje">Preuzmi</a></nav>
+  <a class="btn" data-link="web" href="#preuzimanje">Otvori Pripreme</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1>Priprema za čas<br>za par minuta</h1>
+  <p>Upišeš temu, tip časa i trajanje dijelova časa – Pripreme naprave pripremu po pedagoškim normama i kurikulumu. Godišnji i mjesečni planovi raspoređeni po kalendaru, spremni za štampu i Word.</p>
+  <div class="row"><a class="btn light" data-link="web" href="#preuzimanje">Probaj besplatno</a><a class="btn ghost" style="color:#fff;border-color:#fff" href="#paketi">Paketi i cijene</a></div>
+  <div class="badges"><span>Učitelji, nastavnici, profesori</span><span>Imami i muallimi (mekteb)</span><span>Bosanski, hrvatski, srpski</span><span>Web, Windows, Android</span></div>
+</div></div>
+
+<section id="mogucnosti"><div class="wrap">
+  <h2>Manje papira, više vremena za učenike</h2>
+  <p class="lead">Pripreme prate zakone, pravilnike i ishode učenja, a ti zadržavaš zadnju riječ.</p>
+  <div class="grid">
+    <div class="card"><div class="ico">✎</div><h3>Priprema za čas</h3><p>Odabereš temu, tip i oblik časa i minute za uvodni, glavni i završni dio. Priprema je gotova za par minuta, po tvom obrascu.</p></div>
+    <div class="card"><div class="ico">▦</div><h3>Godišnji plan</h3><p>Iz sadržaja udžbenika i smjernica, raspoređen po sedmicama i kalendaru škole. Možeš mijenjati raspored i nazive tema.</p></div>
+    <div class="card"><div class="ico">▤</div><h3>Mjesečni plan</h3><p>Iz potvrđenog godišnjeg plana, s datumima časova. Priprema iz mjesečnog plana dobije temu i datum sama.</p></div>
+    <div class="card"><div class="ico">☪</div><h3>Mekteb</h3><p>Za imame i muallime: raspored po Pravilniku i NPP-u mektebske pouke, praznici i mubarek dani, pripreme za kiraet.</p></div>
+    <div class="card"><div class="ico">W</div><h3>Word i štampa</h3><p>Svaka priprema i plan u Wordu ili spremni za štampu. Aplikacija pamti format koji koristiš.</p></div>
+    <div class="card"><div class="ico">◎</div><h3>Jedan nalog</h3><p>Isti nalog i krediti važe i za Digitalnog muallima. Prijava na webu, Windowsu i Androidu.</p></div>
+  </div>
+</div></section>
+
+<section id="paketi" class="alt"><div class="wrap">
+  <h2>Paketi</h2>
+  <p class="lead">Mjesečno ili godišnje. Novi nalog dobija probne kredite; u probi se pripreme štampaju s oznakom „Probna verzija“.</p>
+  <div class="prices">
+    <div class="price"><h3 style="margin:0;font-size:24px">Osnovni</h3><div class="amount">9 KM <small>/ mjesečno</small></div><p style="margin:0;color:var(--muted)">90 KM godišnje · dijaspora 4,90 € / 49 €</p><ul><li>Pripreme za čas</li><li>Word i štampa</li></ul></div>
+    <div class="price best"><span class="tag">Najčešći izbor</span><h3 style="margin:0;font-size:24px">Srednji</h3><div class="amount">15 KM <small>/ mjesečno</small></div><p style="margin:0;color:var(--muted)">150 KM godišnje · dijaspora 7,90 € / 79 €</p><ul><li>Sve iz Osnovnog</li><li>Godišnji i mjesečni planovi</li><li>Više kredita mjesečno</li></ul></div>
+    <div class="price"><h3 style="margin:0;font-size:24px">Pro</h3><div class="amount">23 KM <small>/ mjesečno</small></div><p style="margin:0;color:var(--muted)">230 KM godišnje · dijaspora 11,90 € / 119 €</p><ul><li>Sve iz Srednjeg</li><li>Najdetaljniji obrasci priprema</li><li>Najviše kredita mjesečno</li></ul></div>
+  </div>
+</div></section>
+
+<section id="preuzimanje"><div class="wrap">
+  <h2>Preuzmi</h2>
+  <p class="lead">Pripreme rade u pregledniku, a možeš ih instalirati i kao aplikaciju. Aplikacija sama javi kad izađe nova verzija.</p>
+  <p id="verzija" class="lead" style="font-size:15px;margin-top:-6px"></p>
+  <div class="downloads">
+    <div class="card"><h3>Web</h3><p>Na bilo kojem računaru, tabletu ili telefonu, bez instalacije.</p><a class="btn" data-link="web" href="#">Otvori Pripreme</a></div>
+    <div class="card"><h3>Windows</h3><p>Pripreme u svom prozoru, s ikonom na radnoj površini.</p><a class="btn ghost" data-link="windows" href="#">Preuzmi (.exe)</a></div>
+    <div class="card"><h3>Android</h3><p>Za telefon i tablet. Fotografiši stranicu udžbenika kamerom direktno u pripremu.</p><a class="btn ghost" data-link="android" href="#">Preuzmi (.apk)</a></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  © <span id="y"></span> Pripreme · Kontakt: <a id="mail" href="#">e-mail</a>
+</div></footer>
+
+<script>
+  // ====== PODACI ZA IZMJENU ======
+  const KONTAKT_EMAIL = 'UPISI@EMAIL.ba';
+  // ================================
+  document.getElementById('y').textContent = new Date().getFullYear();
+  const mail = document.getElementById('mail');
+  mail.href = `mailto:${KONTAKT_EMAIL}`; mail.textContent = KONTAKT_EMAIL;
+  // Linkovi i verzija dolaze iz verzija.json (ažurira ga objavljivanje nove verzije; "web" je adresa aplikacije).
+  const dugmad = document.querySelectorAll('[data-link]');
+  const tekst = { web: 'Otvori Pripreme', windows: 'Preuzmi (.exe)', android: 'Preuzmi (.apk)' };
+  dugmad.forEach((a) => { if (a.dataset.link !== 'web' || !a.closest('header, .hero')) { a.classList.add('off'); a.textContent = 'Uskoro'; a.removeAttribute('href'); } });
+  fetch('verzija.json?t=' + Date.now()).then((r) => r.json()).then((v) => {
+    const fmt = (d) => (d ? d.split('-').reverse().join('.') + '.' : '');
+    const linkovi = { web: v.web, windows: v.windows?.link, android: v.android?.link };
+    dugmad.forEach((a) => {
+      const l = linkovi[a.dataset.link];
+      if (!l) return;
+      a.href = l;
+      a.classList.remove('off');
+      if (!a.closest('header, .hero')) a.textContent = tekst[a.dataset.link];
+    });
+    const dijelovi = [];
+    if (v.windows?.verzija) dijelovi.push(`Windows ${v.windows.verzija} (${fmt(v.windows.datum)})`);
+    if (v.android?.verzija) dijelovi.push(`Android ${v.android.verzija} (${fmt(v.android.datum)})`);
+    if (dijelovi.length) document.getElementById('verzija').textContent = 'Najnovija verzija: ' + dijelovi.join(' · ');
+  }).catch(() => {});
+</script>
+</body>
+</html>

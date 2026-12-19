@@ -1,0 +1,16 @@
+{
+  "naziv": "Pripreme",
+  "web": "",
+  "windows": {
+    "verzija": "1.0.0",
+    "datum": "2026-12-19",
+    "napomena": "Prva verzija",
+    "link": "https://github.com/dzenan996/pripreme-web/releases/download/v1.0.0/Pripreme-Setup.exe"
+  },
+  "android": {
+    "verzija": "1.0.0",
+    "datum": "2026-12-19",
+    "napomena": "Prva verzija",
+    "link": "https://github.com/dzenan996/pripreme-web/releases/download/v1.0.0/Pripreme.apk"
+  }
+}
